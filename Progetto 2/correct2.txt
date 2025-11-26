@@ -1,0 +1,19 @@
+AAGAAGT found 3 times at locations [354, 2141, 2445].
+        there are 1 point-1 mutations of it in S.
+GATATAT found 3 times at locations [650, 2730, 2824].
+        there are 0 point-1 mutations of it in S.
+ATGAGCG found 4 times at locations [901, 1222, 2578, 2959].
+        there are 2 point-1 mutations of it in S.
+CTTCTCT found 3 times at locations [1104, 1205, 1856].
+        there are 1 point-1 mutations of it in S.
+AGGGTGA found 3 times at locations [1589, 2849, 2953].
+        there are 1 point-1 mutations of it in S.
+AACTAAT found 3 times at locations [1602, 2670, 2862].
+        there are 0 point-1 mutations of it in S.
+AGGCGTT found 3 times at locations [1942, 2073, 2928].
+        there are 0 point-1 mutations of it in S.
+For k = 4 no location found.
+For k = 7 best location is 38 with sequence TTGGCGT.
+For k = 14 best location is 28 with sequence ATGCCGGGTGTTGG.
+For k = 21 no location found.
+For k = 28 best location is 4 with sequence TATTTGAGGTCCACCGCCCCGGCCATGC.
